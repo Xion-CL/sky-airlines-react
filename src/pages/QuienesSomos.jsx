@@ -1,5 +1,5 @@
 import React from "react";
-import { Link } from 'react-router-dom';
+import { Link } from "react-router-dom";
 
 const QuienesSomos = () => {
   return (
@@ -101,7 +101,7 @@ const QuienesSomos = () => {
 
               <div className="text-center">
                 <img
-                  src="/diagrama-de-clases.png"
+                  src="https://i.imgur.com/63UhQ2M.png"
                   alt="Diagrama de Clases UML - Sky Airlines"
                   className="img-fluid rounded shadow"
                   style={{ maxHeight: "800px", width: "100%" }}
