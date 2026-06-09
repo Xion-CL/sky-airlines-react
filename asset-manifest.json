@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/sky-airlines-react/static/css/main.03c73117.css",
+    "main.js": "/sky-airlines-react/static/js/main.04379474.js",
+    "index.html": "/sky-airlines-react/index.html",
+    "main.03c73117.css.map": "/sky-airlines-react/static/css/main.03c73117.css.map",
+    "main.04379474.js.map": "/sky-airlines-react/static/js/main.04379474.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.03c73117.css",
+    "static/js/main.04379474.js"
+  ]
+}
