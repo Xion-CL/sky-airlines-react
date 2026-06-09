@@ -1,5 +1,6 @@
 {
   "name": "sky-airlines-react",
+  "homepage": "https://xion-cl.github.io/sky-airlines-react/",
   "version": "1.0.0",
   "private": true,
   "dependencies": {
@@ -10,24 +11,19 @@
     "react-router-dom": "^6.30.4",
     "react-scripts": "5.0.1"
   },
+  "devDependencies": {
+    "gh-pages": "^6.1.1"
+  },
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
   "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version"
-    ]
-  },
-  "devDependencies": {
-    "gh-pages": "^6.3.0"
+    "production": [">0.2%", "not dead", "not op_mini all"],
+    "development": ["last 1 chrome version", "last 1 firefox version"]
   }
 }
